@@ -1,0 +1,82 @@
+# StemDrive Console
+
+<img src="docs/icon.png" width="96" align="right" alt="">
+
+A Windows stem console (VST3 and a standalone app with ASIO). It splits a
+stereo mix into up to 16 stems inside one plugin, and gives every stem its own
+drive channel, sidechain key, insert and fader. Then it sums them back through
+a master insert. You can shape a mix by its parts without bouncing stems. With
+**StemDrive Return**, any stem can also play on its own DAW track.
+
+![StemDrive Console](docs/console.png)
+
+## Download
+
+Get **StemDriveConsole-0.7.0-Windows-Setup.exe** from the
+[latest release](https://github.com/NutsoSix/stemdrive-console/releases/latest).
+It installs StemDrive Console and StemDrive Return (VST3), the standalone app
+and the manual. A portable zip and the full source are on the same page.
+
+Requirements: Windows 10/11 x64, a CPU with AVX2. GPU Accel needs a D3D12 GPU
+with 256 MB of video memory (or 1 GB including shared memory).
+
+## New in 0.7.0: StemDrive NAM on the GPU
+
+![StemDrive NAM](docs/stemdrive-nam.png)
+
+**StemDrive NAM** is a built-in insert for any channel or the master. It plays
+**NAM** (`.nam`), **AIDA-X / RTNeural** and **GuitarML** (`.json`) captures of
+preamps, amps, pedals and EQs, using the engines of
+[Aether NAM](https://github.com/NutsoSix/aether-nam) 0.6.1:
+
+- **GPU Accel**: WaveNet, LSTM and GRU models run on the graphics card, after
+  checks against the CPU engine. If a check fails the model runs on the CPU,
+  and the window says why. The GPU adds 512 samples of latency, which the
+  console compensates.
+- **Many channels at once**: the models share compute queues, and each channel's
+  GPU work runs while the console does the rest.
+- **Eco CPU**, **Model Knob** (knob-conditioned GuitarML models),
+  **Auto Level** (loudness match) and **Mono** (one model for both sides).
+
+Measured on a Ryzen 5 4500U with a 512 MB integrated Radeon (A1 WaveNet,
+stereo, 48 kHz, 512-sample blocks; each block must finish in 10.7 ms):
+
+| StemDrive Split + StemDrive NAM on | CPU, multi-core | GPU |
+|---|---|---|
+| 6 channels | 8.5 ms per block | 4.7 ms per block |
+| 14 channels | 18.7 ms (too slow) | 11.9 ms |
+
+## What it does
+
+- **Stem splitters**: the built-in **StemDrive Split** (14 stems) and
+  **StemDrive Drums** (6 drum stems) have zero latency. They use filter DSP,
+  not machine learning: frequency bands, split into attacks and sustain, with
+  the sustain split into centre and sides. With every channel left at 0 dB
+  they sum back to the original mix. StemDrive can also host LALAL.AI Stem
+  Separator, Acon Digital Remix / Remix Drums, or any VST3 with stem output
+  buses, if you own them.
+- **A drive channel per stem**: Clean, Classic, Asymmetric and Hard
+  saturation, level compensated, with parallel Blend, HPF, fader, mute and
+  solo.
+- **Stem-to-stem sidechain**: any channel can be keyed by another stem or by
+  the DAW's sidechain. Push adds drive on each hit; Duck lowers the level.
+- **Inserts**: one per channel plus a master insert. Each can hold any VST3 or
+  StemDrive NAM. The insert engine on every slot offers 2x-16x oversampling,
+  gain staging to -18 dBFS, band split, Mid/Side and a delay-compensated mix.
+- **StemDrive Return**: puts any stem on its own track in Cubase, Nuendo or
+  Ableton, sample-exact, with a zero-latency mode.
+- **Multi-core**: channels and their inserts run spread across your CPU cores,
+  with output bit-identical to single core.
+
+The full manual is in [docs/USER_MANUAL.md](docs/USER_MANUAL.md), and it is
+also installed with the plugin.
+
+## License
+
+GNU AGPLv3, see [LICENSE](LICENSE). JUCE is used under its AGPLv3 option.
+The source of every release is attached to it (`StemDriveConsole-x.y.z-source.zip`,
+with build steps in `BUILD.md`). Third-party components are listed in
+[THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
+
+LALAL.AI, Acon Digital and Remix are trademarks of their owners. StemDrive
+Console is not affiliated with them.
