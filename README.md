@@ -12,13 +12,21 @@ a master insert. You can shape a mix by its parts without bouncing stems. With
 
 ## Download
 
-Get **StemDriveConsole-0.7.0-Windows-Setup.exe** from the
+Get **StemDriveConsole-0.7.1-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/stemdrive-console/releases/latest).
 It installs StemDrive Console and StemDrive Return (VST3), the standalone app
 and the manual. A portable zip and the full source are on the same page.
 
 Requirements: Windows 10/11 x64, a CPU with AVX2. GPU Accel needs a D3D12 GPU
 with 256 MB of video memory (or 1 GB including shared memory).
+
+## New in 0.7.1
+
+- **SlimmableContainer captures run on the GPU.** This newer NAM format (used
+  by the Tone Junkie A2 packs and many recent amp captures) ran only on the
+  CPU in 0.7.0.
+- WaveNets with `"slimmable": null` are treated as normal WaveNets, as in the
+  NAM core, so they run on the GPU too.
 
 ## New in 0.7.0: StemDrive NAM on the GPU
 

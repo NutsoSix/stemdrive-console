@@ -1,5 +1,13 @@
 # StemDrive Console changelog
 
+## 0.7.1 (2026-12-15)
+
+- StemDrive NAM: NAM SlimmableContainer files run on the GPU (the full-size
+  submodel, checked against the NAM core like every GPU model). Before, they
+  always ran on the CPU.
+- WaveNet layers with `"slimmable": null` count as normal layers, as in the
+  NAM core, so those models run on the GPU too.
+
 ## 0.7.0 (2026-12-15)
 
 - **StemDrive NAM**: a new built-in insert for any channel or the master. It

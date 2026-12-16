@@ -1,4 +1,14 @@
-# StemDrive Console 0.7.0: User Manual
+# StemDrive Console 0.7.1: User Manual
+
+**New in 0.7.1**
+
+- **SlimmableContainer captures on the GPU**: NAM files in the newer
+  SlimmableContainer format (for example the Tone Junkie A2 packs and many
+  recent amp captures) now run on the GPU. Before, StemDrive NAM showed
+  "GPU not used: ... SlimmableContainer" and ran them on the CPU. StemDrive NAM
+  plays the container's full-size model, the same one the NAM core plays.
+- **WaveNets with `"slimmable": null`** (written by recent NAM trainers) are no
+  longer mistaken for slimmable models, so they run on the GPU too.
 
 **New in 0.7.0**
 
