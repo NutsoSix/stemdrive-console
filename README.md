@@ -12,13 +12,34 @@ a master insert. You can shape a mix by its parts without bouncing stems. With
 
 ## Download
 
-Get **StemDriveConsole-0.7.1-Windows-Setup.exe** from the
+Get **StemDriveConsole-0.7.2-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/stemdrive-console/releases/latest).
 It installs StemDrive Console and StemDrive Return (VST3), the standalone app
 and the manual. A portable zip and the full source are on the same page.
 
 Requirements: Windows 10/11 x64, a CPU with AVX2. GPU Accel needs a D3D12 GPU
 with 256 MB of video memory (or 1 GB including shared memory).
+
+## New in 0.7.2: StemDrive Return 0.8.0
+
+- **StemDrive Return 0.8.0: console first = guaranteed zero latency.** Route
+  the console's track into the Return track's input (Ableton: *Audio From* =
+  the console's track, *Monitor* = In). The DAW then has to process the console
+  first, so the stem for this buffer is always ready: no waiting, no fallback.
+  The Return checks the order on every buffer and shows it in green ("Console
+  runs first"); it ignores whatever arrives at its input.
+- **Same-thread fallback.** When the console is queued behind a Return on the
+  same thread, waiting cannot help: the Return no longer waits (it used to
+  spend up to 70 % of a buffer, 4 times, before giving up) and switches to
+  Low (1 block) after 2 buffers.
+- **Zero comes back by itself** once the console runs first for 64 buffers in
+  a row (backing off up to 4096 if the DAW keeps changing the order).
+- The Return window shows the order (console first / other core / Return
+  first) and a routing tip.
+- Send bus: the console now publishes its audio thread in what was padding, so
+  the bus layout and size are unchanged and older consoles and Returns still
+  work with the new ones (older consoles just don't get the same-thread
+  fallback).
 
 ## New in 0.7.1
 

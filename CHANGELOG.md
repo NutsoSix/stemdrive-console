@@ -1,5 +1,26 @@
 # StemDrive Console changelog
 
+## 0.7.2 (2026-12-21): StemDrive Return 0.8.0
+
+- **StemDrive Return 0.8.0: console first = guaranteed zero latency.** Route
+  the console's track into the Return track's input (Ableton: *Audio From* =
+  the console's track, *Monitor* = In). The DAW then has to process the console
+  first, so the stem for this buffer is always ready: no waiting, no fallback.
+  The Return checks the order on every buffer and shows it in green ("Console
+  runs first"); it ignores whatever arrives at its input.
+- **Same-thread fallback.** When the console is queued behind a Return on the
+  same thread, waiting cannot help: the Return no longer waits (it used to
+  spend up to 70 % of a buffer, 4 times, before giving up) and switches to
+  Low (1 block) after 2 buffers.
+- **Zero comes back by itself** once the console runs first for 64 buffers in
+  a row (backing off up to 4096 if the DAW keeps changing the order).
+- The Return window shows the order (console first / other core / Return
+  first) and a routing tip.
+- Send bus: the console now publishes its audio thread in what was padding, so
+  the bus layout and size are unchanged and older consoles and Returns still
+  work with the new ones (older consoles just don't get the same-thread
+  fallback).
+
 ## 0.7.1 (2026-12-15)
 
 - StemDrive NAM: NAM SlimmableContainer files run on the GPU (the full-size
