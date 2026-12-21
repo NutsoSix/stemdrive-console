@@ -1,5 +1,19 @@
 # StemDrive Console changelog
 
+## 0.8.0 (2026-12-21): StemDrive Reference System
+
+- **StemDrive Reference System**, a new built-in insert: the mix (on the
+  master) or one stem (on a channel insert) plays on an ultra-high-end hi-fi
+  rig in a listening room. Full-range towers near the front wall, linear
+  monoblocks, low-loss cabling; the same house model as Aether NAM 0.15.0's
+  Cab stage and FMX StemDrive 0.2.0. Controls **Room** (early reflections,
+  7 to 27 ms), **Stage** (width with a locked centre), **Wall Bass** (0 to
+  +5 dB at 90 Hz), **Level** and **Mix**. Zero latency, no compression, no
+  added distortion.
+- Load it with the new **Ref System** button on the master slot, or from any
+  channel's **+ insert** menu. It is saved with the session.
+- Ships StemDrive Return 0.8.0 (unchanged).
+
 ## 0.7.2 (2026-12-21): StemDrive Return 0.8.0
 
 - **StemDrive Return 0.8.0: console first = guaranteed zero latency.** Route

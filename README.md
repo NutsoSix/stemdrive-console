@@ -12,13 +12,30 @@ a master insert. You can shape a mix by its parts without bouncing stems. With
 
 ## Download
 
-Get **StemDriveConsole-0.7.2-Windows-Setup.exe** from the
+Get **StemDriveConsole-0.8.0-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/stemdrive-console/releases/latest).
 It installs StemDrive Console and StemDrive Return (VST3), the standalone app
 and the manual. A portable zip and the full source are on the same page.
 
 Requirements: Windows 10/11 x64, a CPU with AVX2. GPU Accel needs a D3D12 GPU
 with 256 MB of video memory (or 1 GB including shared memory).
+
+## New in 0.8.0: StemDrive Reference System
+
+A new built-in insert plays the mix (on the master) or one stem (on a channel
+insert) on an **ultra-high-end hi-fi rig in a listening room**: full-range
+towers near the front wall, linear monoblocks, low-loss cabling. It is the
+same house model as Aether NAM 0.15.0's Cab stage and FMX StemDrive 0.2.0; no
+product is measured or named.
+
+- **Room**: early reflections from the side and back walls (7 to 27 ms).
+- **Stage**: width with a locked centre, so the speakers "disappear".
+- **Wall Bass**: boundary bass from the front wall, 0 to +5 dB at 90 Hz.
+- **Level** and **Mix**.
+
+Zero latency, no compression, no added distortion. Load it with the
+**Ref System** button on the master slot or from any channel's **+ insert**
+menu.
 
 ## New in 0.7.2: StemDrive Return 0.8.0
 
