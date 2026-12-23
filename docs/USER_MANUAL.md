@@ -1,4 +1,7 @@
-# StemDrive Console 0.8.0: User Manual
+# StemDrive Console 0.8.1: User Manual
+
+**New in 0.8.1**: clicking **+ insert** or **Browse…** no longer freezes the
+plugin, and file windows always open in front of the DAW.
 
 **New in 0.8.0**
 

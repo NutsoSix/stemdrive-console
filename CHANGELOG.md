@@ -1,5 +1,17 @@
 # StemDrive Console changelog
 
+## 0.8.1 (2026-12-22): Browse no longer freezes
+
+- **Fixed:** clicking **+ insert** or **Browse…** could freeze the plugin until
+  you clicked outside the DAW, and then needed a second click. The insert menu
+  is now part of the plugin's page, so it cannot block it, and the first click
+  opens it. A click elsewhere or Esc closes it.
+- **Fixed:** file windows (VST3 plugins, NAM models) now belong to the DAW
+  window and come to the front, so they can no longer open behind it. A second
+  click on Browse shows the open window instead of starting another.
+- The channels scroll vertically when the window is too low to show them whole.
+- Ships StemDrive Return 0.8.0 (unchanged).
+
 ## 0.8.0 (2026-12-21): StemDrive Reference System
 
 - **StemDrive Reference System**, a new built-in insert: the mix (on the

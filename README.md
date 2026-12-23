@@ -12,13 +12,19 @@ a master insert. You can shape a mix by its parts without bouncing stems. With
 
 ## Download
 
-Get **StemDriveConsole-0.8.0-Windows-Setup.exe** from the
+Get **StemDriveConsole-0.8.1-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/stemdrive-console/releases/latest).
 It installs StemDrive Console and StemDrive Return (VST3), the standalone app
 and the manual. A portable zip and the full source are on the same page.
 
 Requirements: Windows 10/11 x64, a CPU with AVX2. GPU Accel needs a D3D12 GPU
 with 256 MB of video memory (or 1 GB including shared memory).
+
+## New in 0.8.1: Browse no longer freezes
+
+One click on **+ insert** opens the menu, and file windows (VST3 plugins, NAM
+models) always open in front of the DAW. Before, Browse could freeze the plugin
+until you clicked outside the DAW.
 
 ## New in 0.8.0: StemDrive Reference System
 
