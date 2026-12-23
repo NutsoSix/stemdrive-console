@@ -12,13 +12,20 @@ a master insert. You can shape a mix by its parts without bouncing stems. With
 
 ## Download
 
-Get **StemDriveConsole-0.8.1-Windows-Setup.exe** from the
+Get **StemDriveConsole-0.8.2-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/stemdrive-console/releases/latest).
 It installs StemDrive Console and StemDrive Return (VST3), the standalone app
 and the manual. A portable zip and the full source are on the same page.
 
 Requirements: Windows 10/11 x64, a CPU with AVX2. GPU Accel needs a D3D12 GPU
 with 256 MB of video memory (or 1 GB including shared memory).
+
+## New in 0.8.2: published by NutsoSix
+
+The plugins and the installer now name NutsoSix as the publisher (was
+Noizefield). Plugin IDs, the sound and saved sessions are unchanged. A DAW that
+sorts plugins by maker lists them under NutsoSix after a rescan. StemDrive
+Return is 0.8.1 for the same reason and works with every 0.8.0 console.
 
 ## New in 0.8.1: Browse no longer freezes
 
