@@ -1,4 +1,4 @@
-# StemDrive Console 0.8.2: User Manual
+# StemDrive Console 0.8.3: User Manual
 
 **New in 0.8.1**: clicking **+ insert** or **Browse…** no longer freezes the
 plugin, and file windows always open in front of the DAW.
@@ -203,6 +203,8 @@ It is DSP (filters and short delays), so it adds no latency.
 | **Fader** | -24 to +12 dB | Channel level. |
 | **M / S** | | Mute / solo. |
 
+Knob caps are coloured by job: amber Drive, blue Blend, grey HPF, green Push,
+brown Duck. The master also has a VU meter (0 VU = a peak of -8 dBFS).
 The meter shows the channel level. The thin blue bar shows the key level, and
 red from the top shows the duck reduction. **Key Attack / Release** (top right)
 set the timing for every key.

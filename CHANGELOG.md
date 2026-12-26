@@ -1,5 +1,21 @@
 # StemDrive Console changelog
 
+## 0.8.3: a real console
+
+The window looks like a large-format desk, the same one as FMX StemDrive 0.3.0:
+painted steel channel modules between walnut cheeks, knurled knobs with coloured
+caps (amber Drive, blue Blend, grey HPF, green Push, brown Duck), stem names on
+scribble tape, lit buttons, LED ladders, long-throw faders with a printed dB
+scale, the slots as rack units and a leather arm rest.
+
+- **New:** a VU meter on the master (0 VU = a peak of -8 dBFS).
+- **New:** on a high-density screen (150 % scaling and more) the desk scales to the
+  window, so a whole strip fits, from Drive to Mute.
+- **Changed:** all channel strips have the same width, an insert's name has a
+  line of its own, and a new window opens a little taller.
+- The sound, the parameters, the shortcuts and saved sessions are unchanged.
+  StemDrive Return is still 0.8.1.
+
 ## 0.8.2 (2026-12-23): published by NutsoSix
 
 The plugins and the installer now name NutsoSix as the publisher (was

@@ -12,7 +12,7 @@ a master insert. You can shape a mix by its parts without bouncing stems. With
 
 ## Download
 
-Get **StemDriveConsole-0.8.2-Windows-Setup.exe** from the
+Get **StemDriveConsole-0.8.3-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/stemdrive-console/releases/latest).
 It installs StemDrive Console and StemDrive Return (VST3), the standalone app
 and the manual. A portable zip and the full source are on the same page.
@@ -50,6 +50,22 @@ delay setting.
 Using StemDrive Console and Aether NAM's stems in one project? Give each its own **SEND**
 bus, and set its Returns to the same bus. Aether NAM MO doesn't use Return: its stems
 come out on Ch 1-16.
+
+## New in 0.8.3: a real console
+
+The window looks like a large-format desk, the same one as FMX StemDrive 0.3.0:
+painted steel channel modules between walnut cheeks, knurled knobs with coloured
+caps (amber Drive, blue Blend, grey HPF, green Push, brown Duck), stem names on
+scribble tape, lit buttons, LED ladders, long-throw faders with a printed dB
+scale, the slots as rack units and a leather arm rest.
+
+- **New:** a VU meter on the master (0 VU = a peak of -8 dBFS).
+- **New:** on a high-density screen (150 % scaling and more) the desk scales to the
+  window, so a whole strip fits, from Drive to Mute.
+- **Changed:** all channel strips have the same width, an insert's name has a
+  line of its own, and a new window opens a little taller.
+- The sound, the parameters, the shortcuts and saved sessions are unchanged.
+  StemDrive Return is still 0.8.1.
 
 ## New in 0.8.2: published by NutsoSix
 
