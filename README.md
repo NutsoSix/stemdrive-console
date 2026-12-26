@@ -20,6 +20,37 @@ and the manual. A portable zip and the full source are on the same page.
 Requirements: Windows 10/11 x64, a CPU with AVX2. GPU Accel needs a D3D12 GPU
 with 256 MB of video memory (or 1 GB including shared memory).
 
+## StemDrive Return with the stems in Aether NAM Tape
+
+[Aether NAM Tape](https://github.com/NutsoSix/aether-nam/releases/latest) has a stem
+console built in (the **STEMS** view), and the StemDrive Return from this download works
+with it too. Each stem then plays on its own audio track.
+
+1. Put Aether NAM Tape on the song's track. In the **STEMS** view, switch it on and
+   leave **Mix** at 100%.
+2. Choose the **Position**. **Post** gives stems that already have the NAM, tape and
+   cab sound. **Pre** gives stems from before the NAM.
+3. Click **OPEN CONSOLE** and load **StemDrive Split**. Leave **SEND** on Bus 1.
+4. Make one audio track per stem, put StemDrive Return on each and pick the stem.
+5. Ableton Live: set *Audio From* to the Aether track and *Monitor* to **In**.
+
+**The sound:** in Post, the whole song hits the amp, tape and cab together, so the
+parts share one tone. Then you split it and give each stem its own drive, level and
+effects. In Pre, you get the stems from before the NAM, with only the console's drive
+on them, ready for a different treatment on every track.
+
+A stem that plays on a Return leaves Aether's own output, so you don't hear it twice.
+Set the channel's **Out** to **Return + Master** to keep it in both. Stages after the
+console, such as the limiter, don't reach the Returns.
+
+In Post, a Return doesn't count the delay of the stages before the console. If the
+stems sound late, switch off NAM oversampling and GPU, or correct it with the track's
+delay setting.
+
+Using StemDrive Console and Aether NAM's stems in one project? Give each its own **SEND**
+bus, and set its Returns to the same bus. Aether NAM MO doesn't use Return: its stems
+come out on Ch 1-16.
+
 ## New in 0.8.2: published by NutsoSix
 
 The plugins and the installer now name NutsoSix as the publisher (was
