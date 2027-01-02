@@ -12,7 +12,7 @@ a master insert. You can shape a mix by its parts without bouncing stems. With
 
 ## Download
 
-Get **StemDriveConsole-0.8.3-Windows-Setup.exe** from the
+Get **StemDriveConsole-0.9.0-Windows-Setup.exe** from the
 [latest release](https://github.com/NutsoSix/stemdrive-console/releases/latest).
 It installs StemDrive Console and StemDrive Return (VST3), the standalone app
 and the manual. A portable zip and the full source are on the same page.
@@ -50,6 +50,16 @@ delay setting.
 Using StemDrive Console and Aether NAM's stems in one project? Give each its own **SEND**
 bus, and set its Returns to the same bus. Aether NAM MO doesn't use Return: its stems
 come out on Ch 1-16.
+
+## New in 0.9.0: several effects in one insert
+
+- **Hover tips**: rest the mouse on a control and it says what it is and how to use it.
+
+- **New: Effect Chain**, a built-in insert for a channel or the master: up to 16 effects one after
+  another (VST3, NAM, Reference System), each with on / off and its own window. Mix and Output
+  for the whole chain; Mix stays in phase with effects that add latency. An effect that is not
+  found keeps its place and its settings in the song.
+- **Fixed:** an insert's window opens again after closing it with X.
 
 ## New in 0.8.3: a real console
 

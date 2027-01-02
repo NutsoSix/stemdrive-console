@@ -1,4 +1,4 @@
-# StemDrive Console 0.8.3: User Manual
+# StemDrive Console 0.9.0: User Manual
 
 **New in 0.8.1**: clicking **+ insert** or **Browse…** no longer freezes the
 plugin, and file windows always open in front of the DAW.
@@ -162,6 +162,19 @@ whole input, so put it on a drum bus. Stems: **Kick** (below ~120 Hz),
 
 StemDrive Split + StemDrive Drums together makes no sense: Split has no drum
 stem to hand over, so the drum splitter would get the full mix.
+
+## StemDrive Effect Chain (0.9.0, built in)
+
+Several effects in one insert. Load it with **+ insert** (*Effect Chain*) on a
+channel, or the **Effect Chain** button on the Master insert.
+
+- **Add VST3...** opens the VST3 folder; you can select several files.
+  **Add built-in...** adds the console's own effects. Up to 16; they play from top
+  to bottom.
+- Per effect: on / off, **Up**, **Down**, **Open** (its window), **X** (remove).
+- **Mix** blends the dry sound with the whole chain, in phase also when effects add
+  latency. **Output** sets the level after it.
+- An effect that is not on this computer keeps its place and settings in the song.
 
 ## StemDrive Reference System (0.8.0, built in, zero latency)
 

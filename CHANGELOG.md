@@ -1,5 +1,15 @@
 # StemDrive Console changelog
 
+## 0.9.0: several effects in one insert
+
+- **Hover tips**: rest the mouse on a control and it says what it is and how to use it.
+
+- **New: Effect Chain**, a built-in insert for a channel or the master: up to 16 effects one after
+  another (VST3, NAM, Reference System), each with on / off and its own window. Mix and Output
+  for the whole chain; Mix stays in phase with effects that add latency. An effect that is not
+  found keeps its place and its settings in the song.
+- **Fixed:** an insert's window opens again after closing it with X.
+
 ## 0.8.3: a real console
 
 The window looks like a large-format desk, the same one as FMX StemDrive 0.3.0:
